@@ -38,5 +38,5 @@ To run the local Perceptual Hashing Verification Engine:
 
 **1. Clone the repository**
 ```bash
-git clone [https://github.com/amit-kumar/venom-trace.git](https://github.com/amit-kumar/venom-trace.git)
+git clone [https://github.com/amit-07-git/venom-trace.git](https://github.com/amit-07-git/venom-trace.git)
 cd venom-trace
